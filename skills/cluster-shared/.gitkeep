@@ -1,0 +1,22 @@
+# Cluster-Shared Sub-Skills
+
+This directory contains shared sub-skills that can be reused across all skills in the `business-operations` cluster to prevent duplication and ensure consistency.
+
+## Current Implementation
+
+For `supply-chain-logistics-analyzer`, the shared sub-skills are currently implemented locally in the `skills/` directory:
+- `sub-stakeholder-mapper.md`
+- `sub-requirements-gatherer.md`
+- `sub-scoring-engine.md`
+- `sub-improvement-roadmap.md`
+
+## Migration Plan
+
+As additional skills are added to the cluster, these sub-skills will be:
+1. Extracted to this directory with cluster-agnostic naming
+2. Updated to handle multiple context types
+3. Versioned to support skill-specific customizations
+
+## Standards Reference
+
+See `docs/CLUSTER-INTEGRATION.md` for the complete cluster integration standards.
